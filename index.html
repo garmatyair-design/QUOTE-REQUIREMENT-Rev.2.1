@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nueva Cotización</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>Nueva Cotización</h1>
+
+    <form id="formCotizacion">
+        <div class="row">
+            <label>Fecha de entrega</label>
+            <input type="date" id="fechaEntrega" />
+        </div>
+
+        <div class="row">
+            <label>Cliente</label>
+            <input type="text" id="cliente" placeholder="" />
+        </div>
+
+        <div class="row">
+            <label>Proyecto de referencia</label>
+            <input type="text" id="proyectoRef" />
+        </div>
+
+        <div class="row">
+            <label>Ubicación (manual)</label>
+            <textarea id="ubicacionManual" class="no-resize"></textarea>
+            <button type="button" id="btnGPS">Usar mi ubicación (GPS)</button>
+            <button type="button" id="btnMapa">Mostrar / Ocultar mapa</button>
+        </div>
+
+        <div id="mapa" class="mapa"></div>
+
+        <h2>Medidas de Tarimas</h2>
+        <button type="button" id="agregarTarima">Agregar Tarima</button>
+        <div id="contenedorTarimas"></div>
+
+        <h3>Diseño</h3>
+        <select id="diseno">
+            <option>Sísmico</option>
+            <option>Gravitacional</option>
+        </select>
+
+        <h3>Accesorios (selecciona varios)</h3>
+        <div class="checkbox-group">
+            <label><input type="checkbox" value="Tope posterior"/> Tope posterior</label>
+            <label><input type="checkbox" value="Parrillas de seguridad"/> Parrillas de seguridad</label>
+            <label><input type="checkbox" value="Protectores de puntal"/> Protectores de puntal</label>
+            <label><input type="checkbox" value="Protectores laterales"/> Protectores laterales</label>
+            <label><input type="checkbox" value="Malla anticáida"/> Malla anticáida</label>
+            <label><input type="checkbox" value="Topes a piso"/> Topes a piso</label>
+            <label><input type="checkbox" value="Parrillas de carga"/> Parrillas de carga</label>
+        </div>
+
+        <h3>Adicionales (selecciona varios)</h3>
+        <div class="checkbox-group">
+            <label><input type="checkbox" value="Líder de seguridad"/> Líder de seguridad</label>
+            <label><input type="checkbox" value="Montacargas instalación"/> Montacargas instalación</label>
+            <label><input type="checkbox" value="Plataforma elevación"/> Plataforma elevación</label>
+            <label><input type="checkbox" value="Baños portátiles"/> Baños portátiles</label>
+            <label><input type="checkbox" value="Plantas generadoras"/> Plantas generadoras</label>
+            <label><input type="checkbox" value="Puntos hidratación"/> Puntos hidratación</label>
+            <label><input type="checkbox" value="Tableros eléctricos"/> Tableros eléctricos</label>
+            <label><input type="checkbox" value="Retiro escombro"/> Retiro escombro</label>
+            <label><input type="checkbox" value="Limpieza"/> Limpieza</label>
+            <label><input type="checkbox" value="Instalación etiquetas"/> Instalación etiquetas</label>
+            <label><input type="checkbox" value="Instalación señaléticas"/> Instalación señaléticas</label>
+        </div>
+
+        <button type="submit">Guardar Cotización</button>
+    </form>
+
+    <script src="script.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY&libraries=places"></script>
+</body>
+</html>
